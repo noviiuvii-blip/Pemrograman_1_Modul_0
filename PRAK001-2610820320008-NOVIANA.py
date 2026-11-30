@@ -1,1 +1,1 @@
-print ("Saya Calon Programer No. 1")
+print ("Saya Calon Programmer No. 1")
